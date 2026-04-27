@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+
+<!-- This is something written to show the title that appears in the browser tab -->
+<title>Interactive Custom Website</title>
+
+<!-- This is meant to link the external CSS file used for styling the page for the user -->
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- This is meant to show a main greeting displayed at the top of the page -->
+<!-- This was text that is there because it will change when the user enters their name -->
+<h1 id="greeting">Hello User!</h1>
+
+<!-- This creats a short message shown under the greeting -->
+<!-- This will also change based on user input and what the user wants from the options -->
+<p id="message">Welcome to my interactive website.</p>
+
+<hr>
+
+<!-- This is the section title for the page customization controls -->
+<h2>Customize the Page</h2>
+
+<!-- This is something that labels an input box where the user can type their name in -->
+<!-- JavaScript will use this value to update the greeting with the inputs given -->
+<label for="nameInput">Enter Your Name:</label>
+<input type="text" id="nameInput">
+
+<br><br>
+
+<!-- This is to create a Label and input box for the user to type a custom message -->
+<!-- This message will replace the paragraph text above -->
+<label for="messageInput">Enter a Message:</label>
+<input type="text" id="messageInput">
+
+<br><br>
+
+<!-- This creates a dropdown menu allowing the user to choose a background color -->
+<!-- JavaScript will apply the selected color to the page for the user-->
+<label for="colorSelect">Choose Background Color:</label>
+<select id="colorSelect">
+    <option value="white">White</option>
+    <option value="lightblue">Light Blue</option>
+    <option value="lightgreen">Light Green</option>
+    <option value="lightyellow">Light Yellow</option>
+</select>
+
+<br><br>
+
+<!-- This creates a button the user clicks to apply the customization options -->
+<!-- JavaScript will read the inputs and update the page with any changes -->
+<button id="submitButton">Submit</button>
+
+<hr>
+
+<!-- Section for a simple interactive To-Do list is made here -->
+<h2>To Do List</h2>
+
+<!-- Text box where the user enters a task is made here-->
+<input type="text" id="todoInput" placeholder="Enter a task">
+
+<!-- This is a button that adds the task to the ordered list -->
+<button id="todoButton">Add Task</button>
+
+<!-- This shows an ordered list where tasks will appear -->
+<!-- JavaScript will create list items here for the user-->
+<ol id="todoList"></ol>
+
+<!-- Links the external JavaScript file that makes the page interactive for the user-->
+<script src="script.js"></script>
+
+</body>
+</html>
+
+<button id="submitButton">Submit</button>
+
+<hr>
+
+<h2>To Do List</h2>
+
+<input type="text" id="todoInput" placeholder="Enter a task">
+<button id="todoButton">Add Task</button>
+
+<ol id="todoList"></ol>
+
+<script src="script.js"></script>
+
+</body>
+</html>

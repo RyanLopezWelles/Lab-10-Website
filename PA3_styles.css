@@ -1,0 +1,39 @@
+/* This sets default font for the website */
+body{
+
+font-family: Arial, sans-serif;
+
+background-color: lightblue;
+
+}
+
+/* HERO SECTION STYLING */
+/* Adds background image with dark overlay */
+
+.hero{
+
+background: linear-gradient(
+rgba(0, 0, 0, 0.6),
+rgba(0,0,0,0.6)
+),
+
+url("https://upload.wikimedia.org/wikipedia/commons/6/6f/Tea_plants.jpg");
+
+background-size: cover;
+background-position: center;
+
+/* Adds vertical space inside hero section */
+padding: 120px 0;
+
+}
+
+/* Makes card images uniform size */
+
+.card img{
+
+height: 150px;
+object-fit: cover;
+
+}
+
+

@@ -1,0 +1,155 @@
+<!--
+This file contains the main structure of the restaurant website.
+It includes the gallery, directions section, modal popup,
+and footer information. This is meant to help the user find things better.
+-->
+
+<html lang="en">
+
+<head>
+
+<!-- This is a character that is written here for encoding so text displays correctly -->
+<meta charset="UTF-8">
+
+<!-- This is a feature that allows the website to resize properly on phones/tablets -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- The Title of the Resraunt is shown on browser tab -->
+<title>Lisbon Grill | Portuguese Restaurant</title>
+
+<!-- This is a link to the external CSS file -->
+<link rel="stylesheet" href="New_styles.css">
+
+</head>
+
+<body>
+
+<!-- ===================================================== -->
+<!-- HEADER / RESTAURANT NAME -->
+<!-- This Displays the restaurant title and a short description of both the food and the restraunt-->
+<!-- ===================================================== -->
+
+<header>
+  <h1>Lisbon Grill</h1>
+  <p>Traditional Portuguese Cuisine</p>
+</header>
+
+<!-- ===================================================== -->
+<!-- MENU GALLERY -->
+<!-- On desktop: This shows large images of menu items for the potential customer-->
+<!-- On tablet: image + description displayed together -->
+<!-- On phone: this section is hidden for the phone version -->
+<!-- ===================================================== -->
+
+<section class="gallery">
+
+  <!-- Menu Item 1 -->
+  <div class="menu-item">
+    <img src="bacalhau.png" alt="Bacalhau Dish" onclick="openModal(this)">
+    <p class="description">
+      <strong>Bacalhau à Brás — $17.99</strong><br>
+      Portugal's famous salted cod with eggs, potatoes, onions, and parsley.
+    </p>
+  </div>
+
+  <!-- Menu Item 2 -->
+  <div class="menu-item">
+    <img src="chicken.png" alt="Piri Piri Chicken" onclick="openModal(this)">
+    <p class="description">
+      <strong>Piri-Piri Chicken — $15.99</strong><br>
+      Grilled chicken marinated in Portugal's iconic spicy chili sauce.
+    </p>
+  </div>
+
+  <!-- Menu Item 3 -->
+  <div class="menu-item">
+    <img src="pastel de nata.png" alt="Pastel de Nata" onclick="openModal(this)">
+    <p class="description">
+      <strong>Pastéis de Nata — $5.99</strong><br>
+      Traditional Portuguese custard pastries served warm with cinnamon.
+    </p>
+  </div>
+
+  <!-- Menu Item 4 (Dessert) -->
+  <div class="menu-item">
+    <img src="arroz.png" alt="Arroz Doce" onclick="openModal(this)">
+    <p class="description">
+      <strong>Arroz Doce — $7.99</strong><br>
+      Portuguese sweet rice pudding topped with cinnamon.
+    </p>
+  </div>
+
+  <!-- Menu Item 5 (Drink) -->
+  <div class="menu-item">
+    <img src="wine.png" alt="Portuguese Wine" onclick="openModal(this)">
+    <p class="description">
+      <strong>Douro Valley Red Wine — $8.99</strong><br>
+      Rich Portuguese wine from the famous Douro Valley region.
+    </p>
+  </div>
+
+  <!-- Menu Item 6 (Drink) -->
+  <div class="menu-item">
+    <img src="espresso.png" alt="Portuguese Espresso" onclick="openModal(this)">
+    <p class="description">
+      <strong>Portuguese Espresso — $4.99</strong><br>
+      Strong European-style coffee served in a traditional small cup.
+    </p>
+  </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- DIRECTIONS SECTION -->
+<!-- This only visible on small phone screens for the user -->
+<!-- This only displays directions and a small map image for the user-->
+<!-- ===================================================== -->
+
+<section class="directions">
+  <h2>Visit Lisbon Grill</h2>
+
+  <p>
+    123 Vario Avenue<br>
+    State Collage, PA 57112
+  </p>
+
+  <p>
+    Take Route 120 to the State Collage exit,
+    turn onto Vario Bld,
+    and Lisbon Grill will be on the right.
+  </p>
+
+  <img src="map.png" class="map" alt="Map showing restaurant location">
+</section>
+
+<!-- ===================================================== -->
+<!-- MODAL POPUP WINDOW -->
+<!-- This appears when a menu image is clicked -->
+<!-- This displays the enlarged image and description text -->
+<!-- This makes the background become blurred -->
+<!-- ===================================================== -->
+
+<div id="imageModal" class="modal">
+  <span class="close" onclick="closeModal()">×</span>
+  <img id="modalImage">
+  <p id="modalText"></p>
+</div>
+
+<!-- ===================================================== -->
+<!-- FOOTER -->
+<!-- Desktop: This shows address + contact info -->
+<!-- Tablet: This only has contact info -->
+<!-- Phone: The footer is hidden for the phone version -->
+<!-- ===================================================== -->
+
+<footer>
+  <p>Lisbon Grill</p>
+  <p>123 Vario Avenue, State Collage, PA 57112</p>
+  <p>Email: info@lisboagrill.com</p>
+  <p>Phone: (835) 521-4458</p>
+</footer>
+
+<script src="New_script.js"></script>
+
+</body>
+</html>

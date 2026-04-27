@@ -1,0 +1,35 @@
+/* Styles the entire webpage */
+body {
+    font-family: Arial; /* This is something that sets the font of all text on the page to Arial */
+    text-align: center; /* This is something that cenetrss all text and elements horizontally */
+    background-color: white; /* This sets the default background color of the page */
+}
+
+/* Styles all <h1> heading elements */
+h1 {
+    color: darkblue; /* This changes the main heading text color to dark blue */
+}
+
+/* Styles all input boxes, dropdown menus, and buttons */
+input, select, button {
+    padding: 8px; /* Adds space inside the element so text isn't touching the edges */
+    margin: 5px; /* Adds space around the element to separate it from other elements */
+}
+
+/* Styles all button elements */
+button {
+    background-color: navy; /* This sets the button background color to navy */
+    color: white; /* Makes the text inside the button white */
+    border: none; /* Removes the default border around the button */
+}
+
+/* This changes the button appearance when the mouse hovers over it */
+button:hover {
+    background-color: darkred; /* When the cursor is over the button, it turns dark red */
+}
+
+/* This styles the ordered list used for the To-Do list */
+ol {
+    display: inline-block; /* Allows the list to stay centered on the page */
+    text-align: left; /* Aligns the list text to the left for easier reading */
+}

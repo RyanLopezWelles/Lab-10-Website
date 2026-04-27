@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ryan’s Sneaker Collection for Sale</title>
+</head>
+<body>
+
+    <h1>My Prized Sneaker Collection Must Go 💸</h1>
+
+    <h2>Why I’m Selling</h2>
+    <p>
+        Over the years, I’ve built a <strong>carefully curated sneaker collection</strong> featuring
+        limited editions, classic designs, and rare releases. Unfortunately, tuition bills wait
+        for no one, so I’ve made the tough decision to sell my collection to help cover school
+        expenses. Each pair has been kept in excellent condition and stored properly.
+    </p>
+
+    <h2>What’s in the Collection</h2>
+    <p>
+        The collection includes iconic brands like <strong>Nike</strong>, <strong>Adidas</strong>, and
+        <strong>Jordan</strong>. Some pairs were worn only once, while others were never worn at all.
+        A few of these sneakers are truly <em>irreplaceable</em>, making this sale especially hard
+        for me.
+    </p>
+
+    <p>
+        My personal favorite is a pair of <em>Air Jordan 1 Retro Highs</em>, which perfectly combine
+        comfort and style. Letting them go hurts—but education comes first.
+    </p>
+
+    <h2>Sample Pair</h2>
+    <img 
+        src="https://upload.wikimedia.org/wikipedia/commons/8/89/Air_Jordan_1.jpg" 
+        alt="Air Jordan 1 sneaker" 
+        width="400">
+
+    <!-- Bonus content -->
+    <h2>Highlights of the Collection</h2>
+    <ul>
+        <li>Limited edition releases</li>
+        <li>Original boxes included</li>
+        <li>Smoke-free, climate-controlled storage</li>
+    </ul>
+
+    <p>
+        Learn more about sneaker history at 
+        <a href="https://developer.mozilla.org/en-US/" target="_blank">
+            MDN Web Docs
+        </a>.
+    </p>
+
+</body>
+</html>
+
+
+

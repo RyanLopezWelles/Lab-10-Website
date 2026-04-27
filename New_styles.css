@@ -1,0 +1,208 @@
+/* =====================================================
+GENERAL PAGE STYLING
+Controls overall font, spacing, and background color
+===================================================== */
+
+body{
+  font-family: Arial, sans-serif;
+  margin:0;
+  background:#f4f4f4;
+  text-align:center;
+}
+
+/* =====================================================
+HEADER
+Styles the restaurant name section
+===================================================== */
+
+header{
+  background:#006847;
+  color:white;
+  padding:25px;
+}
+
+header h1{
+  margin:0;
+  font-size:36px;
+}
+
+header p{
+  margin-top:5px;
+  font-size:18px;
+}
+
+/* =====================================================
+DESKTOP MENU GALLERY
+Displays large menu images in a grid
+===================================================== */
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+  padding:30px;
+  justify-items:center;
+}
+
+.menu-item{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.menu-item img{
+  width:100%;
+  max-width:320px;
+  border-radius:10px;
+  cursor:pointer;
+  transition:transform .25s;
+}
+
+.menu-item img:hover{
+  transform:scale(1.05);
+}
+
+/* =====================================================
+MENU ITEM DESCRIPTIONS
+Always visible under images, modal still works
+===================================================== */
+
+.description{
+  display: block;       
+  text-align: center;   
+  margin-top: 8px;
+  font-size: 16px;
+}
+
+/* =====================================================
+MODAL POPUP WINDOW
+Used for the extra credit image zoom feature
+===================================================== */
+
+.modal{
+  display:none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.8);
+  backdrop-filter:blur(6px);
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  color:white;
+}
+
+.modal.show{
+  display:flex;
+}
+
+#modalImage{
+  max-width:420px;
+  border-radius:10px;
+}
+
+#modalText{
+  margin-top:20px;
+  font-size:20px;      /* slightly bigger text */
+}
+
+#modalText strong{
+  font-size:22px;      /* price bold and bigger */
+}
+
+.close{
+  position:absolute;
+  top:30px;
+  right:40px;
+  font-size:40px;
+  cursor:pointer;
+}
+
+/* =====================================================
+FOOTER
+Displays contact information
+===================================================== */
+
+footer{
+  background:#0066cc;
+  color:white;
+  padding:20px;
+}
+
+footer p{
+  margin:5px 0;
+}
+
+/* =====================================================
+DIRECTIONS SECTION
+Hidden by default (only shown on phone)
+===================================================== */
+
+.directions{
+  display:none;
+  padding:25px;
+}
+
+.map{
+  width:220px;
+  margin-top:10px;
+}
+
+/* =====================================================
+TABLET SCREEN LAYOUT
+Images appear next to text descriptions
+===================================================== */
+
+@media (max-width:900px){
+
+  .gallery{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .menu-item{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    gap:20px;
+    max-width:650px;
+  }
+
+  .menu-item img{
+    width:120px;
+  }
+
+  .description{
+    text-align:left;    
+  }
+
+  footer p:nth-child(1),
+  footer p:nth-child(2){
+    display:none;
+  }
+
+}
+
+/* =====================================================
+PHONE SCREEN LAYOUT
+Menu hidden, directions shown to the user.
+===================================================== */
+
+@media (max-width:500px){
+
+  .gallery{
+    display:none;
+  }
+
+  .directions{
+    display:block;
+  }
+
+  footer{
+    display:none;
+  }
+
+}
